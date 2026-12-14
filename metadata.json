@@ -1,0 +1,6 @@
+{
+  "name": "Currency App",
+  "description": "Live multi-currency converter and exchange rate tracker across 48 global currencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
